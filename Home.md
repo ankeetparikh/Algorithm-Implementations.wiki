@@ -1,1 +1,3 @@
-Welcome to the Algorithm-Implementations wiki!
+These are a few of the algorithms I have implemented in Java for competitive programming. Feel free to use it if you wish, and contact me if you have any questions/bugs. I wrote the algorithms so that each class does not require another class, and thus the amount of code that needs to be imported is as little as possible. 
+
+Also, some algorithms were wrote for my understanding and are not meant to be used in a contest. 
